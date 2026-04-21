@@ -4,7 +4,7 @@
 
 Have a question, found a bug, or need help with your subscription?
 
-**[Email Support](mailto:winter.sun85@gmail.com)**
+**[Email Support](mailto:thanhnam.it@gmail.com)**
 
 We'll get back to you within 1–2 business days.
 
